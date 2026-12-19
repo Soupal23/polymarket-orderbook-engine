@@ -62,6 +62,12 @@ flowchart LR
 
 ---
 
+## Application Screenshot
+
+![Polymarket Orderbook Engine Dashboard](utils/ploymarket.png)
+
+---
+
 ## Key Features & Engineering Highlights
 
 - **Fixed-Point Arithmetic (`10^4` scaling)**: Eliminates IEEE-754 floating-point key drift (`PRICE_SCALE = 10000`, `QTY_SCALE = 10000`).
